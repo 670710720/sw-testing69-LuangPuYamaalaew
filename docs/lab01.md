@@ -30,4 +30,12 @@
 
 ## 5 การทดสอบระดับใดควรจับได้
 
-รอเขียน
+ระดับการทดสอบที่ควรตรวจพบคือ Integration Testing และ System Testing โดย Integration Testing ควรตรวจพบความผิดปกติจากการเรียก Tenant Service API ซ้ำหลายครั้ง ซึ่งเกิดจากการทำงานร่วมกันระหว่าง Frontend และ Backend ส่วน System Testing ควรตรวจพบว่าการเรียก API จำนวนมากส่งผลกระทบต่อประสิทธิภาพและความเสถียรของระบบอย่างไร
+
+## แหล่งอ้างอิง
+
+- Cloudflare. (2025, September 13). A deep dive into Cloudflare’s September 12, 2025 dashboard and API outage. https://blog.cloudflare.com/deep-dive-into-cloudflares-sept-12-dashboard-and-api-outage
+
+## การใช้ AI
+
+- ใช้ AI ในการสรุปบทเรียนและนำมาหาความสอดคล้องระหว่างบทเรียนกับระบบที่สืบค้นมา
